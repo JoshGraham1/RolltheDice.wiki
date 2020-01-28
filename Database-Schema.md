@@ -5,6 +5,8 @@
 | id              | integer       | null false, indexed, primary key   |
 | username        | string        | null false, indexed, unique        |
 | email           | string        | null false, indexed, unique        |
+| city            | string        | null false                         |
+| state           | string        | null false                         |
 | password_digest | string        | null false                         |
 | session_token   | string        | null false, indexed, unique        |
 | created_at      | date time     | null false                         |
